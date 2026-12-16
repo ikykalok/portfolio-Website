@@ -1,0 +1,41 @@
+.voice-agent-embed-shell {
+  min-height: 100vh;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  color: #fff8dc;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  background:
+    radial-gradient(circle at 75% 20%, rgba(199, 243, 107, 0.17), transparent 30%),
+    linear-gradient(145deg, #151521, #25213a);
+}
+.voice-agent-embed-shell * {
+  box-sizing: border-box;
+}
+.voice-agent-embed-shell main {
+  width: min(520px, calc(100% - 32px));
+  padding: 28px;
+  border: 2px solid #fff8dc;
+  background: rgba(11, 12, 18, 0.88);
+  box-shadow: 8px 8px 0 #7b1635;
+}
+.voice-agent-embed-shell span,
+.voice-agent-embed-shell small {
+  color: #c7f36b;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}
+.voice-agent-embed-shell h1 {
+  margin: 12px 0;
+  font: 44px/0.95 Georgia, serif;
+}
+.voice-agent-embed-shell p {
+  font-size: 15px;
+  line-height: 1.55;
+}
+.voice-agent-embed-shell small {
+  display: block;
+  margin-top: 30px;
+  color: #f5a4bc;
+  line-height: 1.5;
+}
